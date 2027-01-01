@@ -1,6 +1,6 @@
 # Image Classification with Transfer Learning (ResNet50)
 
-Deep Learning course, Homework 2 (Computer Vision). İsa Mirza Sincap, 23120205033.
+Deep Learning course, Homework 2 (Computer Vision). İsa Mirza Sincap.
 
 I photographed five everyday objects with my phone (pen, watch, basket, chicken, pillow) and trained a
 5-class image classifier for them. The training data comes from Open Images V7. The model is an
